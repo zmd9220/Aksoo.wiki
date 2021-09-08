@@ -1,4 +1,3 @@
-
 ## 📆Daily Scrum & Wrap-up
 
 
@@ -11,7 +10,7 @@
 
 ## 🤙Rules
 
-- [그라운드 룰]()
+- [그라운드 룰](https://lab.ssafy.com/s05-ai-image/S05P21B306/-/wikis/01.-Ground-Rules)
 - [스크럼 규칙]()
 - [Git flow 와 CI/CD]()
 
