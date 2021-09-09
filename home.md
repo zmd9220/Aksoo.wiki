@@ -4,9 +4,9 @@
 | ---------------- | :-------------------------------------- | --------------------------------------- | --------------------------------------- | --------------------------------------- | --------------------------------------- | :--------------- |
 | [🧐Sprint 회의]() | **6**<br>🌞Scrum <br>🌛Wrap-up            | **7**<br/>🌞Scrum <br/>🌛Wrap-up          | **8**<br/>🌞Scrum <br/>🌛Wrap-up          | **9**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | **10**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | [🤔Sprint 회고]() |
 | [🧐Sprint 회의]() | **13**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **14**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **15**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **16**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **17**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | [🤔Sprint 회고]() |
-| [🧐Sprint 회의]() | **20**<br/>🍁추석연휴🍂                   | **21**<br/>🍁추석연휴🍂                   | **22**<br/>🍁추석연휴🍂                   | **23**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **24**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | [🤔Sprint 회고]() |
+| [🧐Sprint 회의]() | **20**<br/><br/>🍁추석연휴🍂              | **21**<br/><br/>🍁추석연휴🍂              | **22**<br/><br/>🍁추석연휴🍂              | **23**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **24**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | [🤔Sprint 회고]() |
 | [🧐Sprint 회의]() | **27**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **28**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **29**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **30**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]() | **1**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | [🤔Sprint 회고]() |
-| [🧐Sprint 회의]() | **4**<br/>🚩대체공휴일                   | **5**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | **6**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | **7**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | **8**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | [🤔Sprint 회고]() |
+| [🧐Sprint 회의]() | **4**<br/><br/>🚩대체공휴일              | **5**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | **6**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | **7**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | **8**<br/>[🌞Scrum]() <br/>[🌛Wrap-up]()  | [🤔Sprint 회고]() |
 
 
 
