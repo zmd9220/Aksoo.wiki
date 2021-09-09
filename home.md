@@ -14,7 +14,7 @@
 
 - [기획제안서]()
 - [화면기획서]()
-- [제품백로그]()
+- [기능명세서](https://www.notion.so/addc56cc5c3e41e38de282a813dc8514?v=093b782f46d74057bfa76082db05c5fc)
 
 ## 🤙Rules
 
